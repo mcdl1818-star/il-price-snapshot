@@ -1,0 +1,98 @@
+{
+ "version": "202612261150",
+ "generatedAt": "2026-12-26T11:50:31Z",
+ "format": "columnar-v1",
+ "promoIgnored": true,
+ "formatV2": "columnar-v2",
+ "productsV2": 11011,
+ "weightedProductsV2": 902,
+ "weightedConflictsV2": 0,
+ "products": 10243,
+ "prices": 16306,
+ "branches": {
+  "shukhair-004": {
+   "status": "available",
+   "items": 6183,
+   "skippedRows": 416,
+   "keptBarcoded": 6183,
+   "keptLocal": 415,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 1,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058148776-000-004-20261226-060631.GZ",
+   "seconds": 13.3
+  },
+  "netto-054": {
+   "status": "available",
+   "items": 6188,
+   "skippedRows": 287,
+   "keptBarcoded": 6188,
+   "keptLocal": 285,
+   "dropped": {
+    "invalidPrice": 1,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 1,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058156016-010-054-20261226-063820.GZ",
+   "seconds": 16.8
+  },
+  "zolbegadol-024": {
+   "status": "available",
+   "items": 3935,
+   "skippedRows": 76,
+   "keptBarcoded": 3935,
+   "keptLocal": 68,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 8,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058173198-000-024-20261226-040719.GZ",
+   "seconds": 12.9
+  },
+  "osherad-003": {
+   "status": "not_connected",
+   "error": "no Stores file listed",
+   "seconds": 8.5
+  },
+  "osherad-026": {
+   "status": "not_connected",
+   "error": "no Stores file listed",
+   "seconds": 0.0
+  },
+  "osherad-028": {
+   "status": "not_connected",
+   "error": "no Stores file listed",
+   "seconds": 0.0
+  },
+  "ramilevy-003": {
+   "status": "not_connected",
+   "error": "no Stores file listed",
+   "seconds": 8.0
+  },
+  "ramilevy-001": {
+   "status": "not_connected",
+   "error": "no Stores file listed",
+   "seconds": 0.0
+  }
+ },
+ "files": {
+  "prices.json": {
+   "rawBytes": 1277383,
+   "gzipBytes": 270985
+  },
+  "prices-v2.json": {
+   "rawBytes": 1479577,
+   "gzipBytes": 293626
+  }
+ },
+ "durationSeconds": 60.0
+}
