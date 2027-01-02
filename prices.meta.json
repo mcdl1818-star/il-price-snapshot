@@ -1,0 +1,153 @@
+{
+ "version": "202701021230",
+ "generatedAt": "2027-01-02T12:30:35Z",
+ "format": "columnar-v1",
+ "promoIgnored": true,
+ "formatV2": "columnar-v2",
+ "productsV2": 23004,
+ "weightedProductsV2": 2016,
+ "weightedConflictsV2": 6,
+ "products": 22211,
+ "prices": 55235,
+ "branches": {
+  "shukhair-004": {
+   "status": "available",
+   "items": 6276,
+   "skippedRows": 427,
+   "keptBarcoded": 6276,
+   "keptLocal": 423,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 4,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058148776-000-004-20270102-065542.GZ",
+   "seconds": 10.9
+  },
+  "netto-054": {
+   "status": "available",
+   "items": 6117,
+   "skippedRows": 305,
+   "keptBarcoded": 6117,
+   "keptLocal": 303,
+   "dropped": {
+    "invalidPrice": 1,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 1,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058156016-010-054-20270102-072358.GZ",
+   "seconds": 11.0
+  },
+  "zolbegadol-024": {
+   "status": "available",
+   "items": 3916,
+   "skippedRows": 74,
+   "keptBarcoded": 3916,
+   "keptLocal": 67,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 7,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058173198-000-024-20270102-045538.GZ",
+   "seconds": 10.2
+  },
+  "osherad-003": {
+   "status": "available",
+   "items": 6348,
+   "skippedRows": 0,
+   "keptBarcoded": 6348,
+   "keptLocal": 0,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 0,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290103152017-001-003-20270102-140501.gz",
+   "seconds": 28.7
+  },
+  "osherad-026": {
+   "status": "available",
+   "items": 6359,
+   "skippedRows": 0,
+   "keptBarcoded": 6359,
+   "keptLocal": 0,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 0,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290103152017-001-026-20270102-140501.gz",
+   "seconds": 2.7
+  },
+  "osherad-028": {
+   "status": "available",
+   "items": 5839,
+   "skippedRows": 0,
+   "keptBarcoded": 5839,
+   "keptLocal": 0,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 0,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290103152017-001-028-20270102-140502.gz",
+   "seconds": 2.9
+  },
+  "ramilevy-003": {
+   "status": "available",
+   "items": 7583,
+   "skippedRows": 0,
+   "keptBarcoded": 7583,
+   "keptLocal": 0,
+   "dropped": {
+    "invalidPrice": 0,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 0,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058140886-001-003-20270102-120006.gz",
+   "seconds": 17.4
+  },
+  "ramilevy-001": {
+   "status": "available",
+   "items": 12797,
+   "skippedRows": 3,
+   "keptBarcoded": 12797,
+   "keptLocal": 0,
+   "dropped": {
+    "invalidPrice": 3,
+    "noName": 0,
+    "noCode": 0,
+    "nonGoods": 0,
+    "duplicate": 0
+   },
+   "file": "PriceFull7290058140886-001-001-20270102-121501.gz",
+   "seconds": 4.5
+  }
+ },
+ "files": {
+  "prices.json": {
+   "rawBytes": 2843298,
+   "gzipBytes": 597157
+  },
+  "prices-v2.json": {
+   "rawBytes": 3322186,
+   "gzipBytes": 656538
+  }
+ },
+ "durationSeconds": 89.7
+}
